@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Francisco Miguel Ramírez Gaspar">
+    <title>Incidencia de clase</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header>
+        <img src="recursos/IAT-LOGOTIPO.jpg" alt="Logo C.P.I.F.P Alan Turing">
+    </header>
+    <main>
+        <form action="procesarincidencia.php" method="post" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Nueva incidencia</legend>
+                <div class="elemento-formulario">
+                    <label for="profesor">profesor*</label>
+                    <input type="text" name="profesor" id="profesor" value="Sergio Sanchez Martín" required>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="email">email*</label>
+                    <input type="text" name="email" id="email" value="educacion-online-malaga.ced@juntadeandalucia.es" required>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="departamento">departamento*</label>
+                    <select type="text" name="departamento" id="departamento" required>
+                        <option value="Informática">Informática</option>
+                        <option value="Electrónica">Electrónica</option>
+                        <option value="Comercio">Comercio</option>
+                    </select>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="aula">Aula*</label>
+                    <input type="text" name="aula" id="aula" value="aula" required>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="fecha">Día de la Incidencia*</label>
+                    <input type="week" name="hora" id="hora" required>
+                </div>
+
+                <div class="elemento-formulario">
+                    <label for="descripcion">Descripcion de la incidencia*</label>
+                    <textarea name="descripcion" id="descripcion" required></textarea>
+                </div>
+
+                <div class="elemento-formulario-imagen">
+                    <label for="imagen">Imagen de la incidencia (opcional)</label>
+                    <input type="file" name="imagen" id="imagen" accept="image/*">
+                </div>
+
+                <div class="botones-formulario">
+                    <input type="submit" value="Enviar incidencia">
+                    <input type="reset" value="borrar formulario">
+                </div>
+            </fieldset>
+        </form>
+    </main>
+    <footer>
+        <h3>Síguenos</h3>
+        <div class="redes-sociales">
+            <a href="https://www.facebook.com/cpifpalanturing" target="_blank">
+                <img src="recursos/icons8-facebook-48.png" alt="https://www.facebook.com/cpifpalanturing">
+            </a>
+
+            <a href="https://www.instagram.com/cpifpalanturing/" target="_blank">
+                <img src="recursos/icons8-instagram-48.png" alt="https://www.instagram.com/cpifpalanturing/">
+            </a>
+
+            <a href="https://x.com/cpifpalanturing" target="_blank">
+                <img src="recursos/icons8-twitter-48.png" alt="https://x.com/cpifpalanturing">
+            </a>
+            <a href="https://www.youtube.com/@cpifpalanturing" target="_blank">
+                <img src="recursos/icons8-youtube-48.png" alt="https://www.youtube.com/@cpifpalanturing">
+            </a>
+            <a href="https://fpalanturing.es/" target="">
+                <img src="recursos/icons8-website-48.png" alt="https://fpalanturing.es/">
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
